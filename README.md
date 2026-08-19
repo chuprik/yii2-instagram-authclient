@@ -28,7 +28,7 @@ to the `require` section of your composer.json.
 
 ## Usage
 
-You must read the yii2-authclient [docs](https://github.com/yiisoft/yii2/blob/master/docs/guide/security-auth-clients.md)
+You must read the yii2-authclient [docs](https://www.yiiframework.com/doc/guide/2.0/security-auth-clients)
 
 Register your application [in Instagram](http://instagram.com/developer/clients/register)
 
